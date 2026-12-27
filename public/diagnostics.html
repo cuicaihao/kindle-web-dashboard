@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Kindle Browser Diagnostics</title>
+    <link rel="stylesheet" href="diagnostics.css">
+</head>
+<body>
+    <h1>Kindle Browser Diagnostics</h1>
+    <p class="css-sample">CSS sample. Look for a thick black border and a pale gray background.</p>
+    <table class="layout-sample" aria-label="Layout sample">
+        <tr><td>1</td><td>2</td><td>3</td></tr>
+    </table>
+    <p><img src="diagnostics.png" width="90" height="24" alt="PNG sample failed to load">
+        Look for black, gray and white bands.</p>
+
+    <h2>JavaScript</h2>
+    <table class="script-results">
+        <tr><th scope="row">ES5 script</th><td id="script-status">Waiting for script</td></tr>
+        <tr><th scope="row">Date</th><td id="date-status">Waiting for script</td></tr>
+        <tr><th scope="row">setTimeout</th><td id="timeout-status">Waiting for script</td></tr>
+        <tr><th scope="row">setInterval</th><td id="interval-status">Waiting for script</td></tr>
+        <tr><th scope="row">XHR</th><td id="xhr-status">Waiting for script</td></tr>
+    </table>
+
+    <h2>Page refresh</h2>
+    <p><a href="refresh-test.html">Test meta refresh</a>. This should return here after five seconds.</p>
+    <script src="diagnostics.js"></script>
+</body>
+</html>
