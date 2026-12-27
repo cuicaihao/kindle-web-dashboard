@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>$location Weather</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <noscript><meta http-equiv="refresh" content="$reload_seconds"></noscript>
+</head>
+<body>
+    <div class="time-panel" id="time-panel"
+         data-clock-samples="$clock_samples"
+         data-clock-elapsed-ms="$clock_elapsed_ms"
+         data-clock-interval-ms="$clock_interval_ms"
+         data-reload-ms="$reload_ms">
+        <h1>$place <span class="clock-zone"><span aria-hidden="true">· </span><span id="clock-zone">$zone_label</span></span></h1>
+        <p id="clock">$clock</p>
+        <p id="local-date">$date</p>
+    </div>
+
+    <div class="weather-panel">
+        <div class="current">
+            <p class="temperature">$current_temperature$current_icon</p>
+            <p class="condition">$condition</p>
+        </div>
+        <table class="summary" aria-label="Today's weather">
+            <tr><th scope="row">Today's low</th><td>$low</td></tr>
+            <tr><th scope="row">Today's high</th><td>$high</td></tr>
+            <tr><th scope="row">Sunrise</th><td>$sunrise</td></tr>
+            <tr><th scope="row">Sunset</th><td>$sunset</td></tr>
+            <tr><th scope="row">Peak UV index</th><td>$uv</td></tr>
+        </table>
+    </div>
+
+    $status
+    <h2 id="outlook-title">$outlook_title</h2>
+    $outlook
+
+    <div class="weekly-panel">
+        <h2 id="weekly-title">Next 7 days</h2>
+        $weekly_outlook
+    </div>
+
+    $stocks_panel
+
+    <div class="footer">
+        <p>$updated</p>
+        <p><a href="./">Refresh</a> <span class="separator">·</span> Weather data by <a href="https://open-meteo.com/">Open-Meteo</a></p>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,340 @@
+body {
+    max-width: 31em;
+    margin: 0 auto;
+    padding: 0.5em 0.9em;
+    background: #fff;
+    color: #000;
+    font: 100%/1.3 Arial, sans-serif;
+}
+
+h1,
+h2,
+p {
+    margin: 0;
+}
+
+h1 {
+    font-size: 1.1em;
+}
+
+h2 {
+    margin-top: 0.5em;
+    font-size: 1em;
+}
+
+.time-panel {
+    padding: 0.45em 0;
+    border-top: 4px solid #000;
+    border-bottom: 1px solid #000;
+    text-align: center;
+}
+
+.clock-zone {
+    display: inline-block;
+    margin-left: 0.18em;
+    color: #333;
+    font-size: 0.8em;
+    font-weight: normal;
+    white-space: nowrap;
+}
+
+#clock {
+    font-size: 4.4em;
+    font-weight: bold;
+    line-height: 1;
+}
+
+#local-date,
+.condition {
+    margin-top: 0.3em;
+}
+
+.weather-panel {
+    display: table;
+    width: 100%;
+    padding: 0.35em 0;
+    border-bottom: 1px solid #000;
+}
+
+.current,
+.summary {
+    display: table-cell;
+    vertical-align: middle;
+}
+
+.current {
+    width: 40%;
+    padding-right: 0.5em;
+}
+
+.temperature {
+    font-size: 2.3em;
+    font-weight: bold;
+    line-height: 1.1;
+    white-space: nowrap;
+}
+
+.current-icon {
+    margin-left: 0.15em;
+    vertical-align: middle;
+}
+
+.outlook-icon {
+    margin-right: 0.4em;
+    vertical-align: -0.18em;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 0.08em 0;
+    text-align: left;
+    vertical-align: top;
+}
+
+td {
+    padding-left: 0.55em;
+}
+
+.summary td {
+    text-align: right;
+}
+
+.summary {
+    width: 60%;
+}
+
+.forecast {
+    width: 100%;
+    margin-top: 0.25em;
+}
+
+.forecast tr {
+    border-top: 1px solid #bbb;
+}
+
+.forecast th,
+.forecast td {
+    padding-top: 0.15em;
+    padding-bottom: 0.15em;
+}
+
+.forecast th {
+    width: 1%;
+    padding-right: 0.65em;
+    white-space: nowrap;
+}
+
+.outlook-note {
+    margin: 0.25em 0;
+}
+
+.weekly-panel {
+    margin-top: 0.45em;
+    border-top: 1px solid #bbb;
+}
+
+.weekly {
+    table-layout: fixed;
+    width: 100%;
+    margin-top: 0.25em;
+    font-size: 0.85em;
+}
+
+.weekly th,
+.weekly td {
+    padding: 0.05em 0;
+    text-align: center;
+}
+
+.weekly th:first-child,
+.weekly td:first-child {
+    width: 2.2em;
+    text-align: left;
+}
+
+.weekly-icon {
+    vertical-align: middle;
+}
+
+.markets-panel {
+    display: table;
+    width: 100%;
+    margin-top: 0.45em;
+    border-top: 1px solid #bbb;
+}
+
+.markets-single {
+    display: block;
+}
+
+.markets-col {
+    display: table-cell;
+    vertical-align: top;
+}
+
+.markets-stocks {
+    width: 56%;
+    padding-right: 0.55em;
+}
+
+.markets-fx {
+    width: 44%;
+    padding-left: 0.55em;
+    border-left: 1px solid #bbb;
+}
+
+.stocks-meta {
+    font-weight: normal;
+    font-size: 0.85em;
+    color: #444;
+}
+
+.quotes {
+    width: 100%;
+    margin-top: 0.2em;
+    font-size: 0.8em;
+}
+
+.quotes tr+tr {
+    border-top: 1px solid #ddd;
+}
+
+.quotes th,
+.quotes td {
+    padding: 0.2em 0.18em;
+    vertical-align: middle;
+}
+
+.quotes th {
+    padding-left: 0;
+    text-align: left;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.quote-price {
+    text-align: right;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.quote-change {
+    width: 1%;
+    padding-right: 0;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.change {
+    display: inline-block;
+    min-width: 4.2em;
+    padding: 0.08em 0.28em;
+    border-radius: 3px;
+    text-align: center;
+    font-size: 0.88em;
+    font-weight: bold;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.change-up {
+    background: #000;
+    color: #fff;
+    border: 1px solid #000;
+}
+
+.change-down {
+    background: #fff;
+    color: #000;
+    border: 1px solid #000;
+}
+
+.change-flat {
+    background: #fff;
+    color: #444;
+    border: 1px solid #999;
+}
+
+.status {
+    margin-top: 0.65em;
+    padding: 0.35em 0.5em;
+    border: 1px solid #000;
+    font-weight: bold;
+}
+
+.footer {
+    margin-top: 0.3em;
+    padding-top: 0.3em;
+    border-top: 1px solid #000;
+    font-size: 0.875em;
+}
+
+.footer p+p {
+    margin-top: 0.25em;
+}
+
+a {
+    color: #000;
+}
+
+.separator {
+    margin: 0 0.3em;
+}
+
+@media (min-width: 341px) and (min-height: 550px) {
+    #clock {
+        font-size: 4.6em;
+    }
+
+    .forecast th,
+    .forecast td {
+        padding-top: 0.2em;
+        padding-bottom: 0.2em;
+    }
+}
+
+@media (max-width: 340px) {
+    body {
+        padding-left: 0.6em;
+        padding-right: 0.6em;
+    }
+
+    .time-panel h1 {
+        font-size: 1em;
+    }
+
+    .temperature {
+        font-size: 2em;
+    }
+
+    .current-icon {
+        width: 28px;
+        height: 28px;
+    }
+
+    .markets-panel,
+    .markets-col {
+        display: block;
+        width: 100%;
+        padding: 0;
+        border-left: 0;
+    }
+
+    .markets-fx {
+        margin-top: 0.35em;
+        border-top: 1px solid #bbb;
+    }
+
+    .quotes {
+        font-size: 0.78em;
+    }
+
+    .change {
+        min-width: 4em;
+        padding: 0.06em 0.2em;
+    }
+}
