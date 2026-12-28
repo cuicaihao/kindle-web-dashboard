@@ -24,6 +24,16 @@ SSL_CERT_FILE=/etc/ssl/cert.pem uv run python dashboard.py --bind <your-mac-ip>
 - You can omit `SSL_CERT_FILE=/etc/ssl/cert.pem` on Linux, with Homebrew Python, or on macOS after installing Python's CA certificates.
 - Run this plain-HTTP server only on a trusted local network, and keep the host awake so the Kindle can fetch scheduled reloads.
 
+## Hosting and Kindle options
+
+### Raspberry Pi or home server
+
+The dashboard runs on a Python host; the Kindle only opens its web page. A Raspberry Pi or other always-on Linux host is a natural option, but this deployment has not yet been tested. It requires Python 3.14 and `uv` as shown above. Reserve the host's LAN address in your router and bind the server to an address the Kindle can reach (the default is `127.0.0.1`). Keep the HTTP server on your trusted home network and do not forward its port to the internet.
+
+### Using a Kindle
+
+Jailbreaking is not required: open the dashboard URL from the Kindle's built-in Experimental Browser and bookmark it. This project is a hosted web app, not a Kindle browser extension or native Kindle app. A separate, experimental launcher for jailbroken devices could open the hosted page, but compatibility depends on the exact Kindle model and firmware and is not tested or provided here. Consult current, device-specific [KindleModding guides](https://kindlemodding.org/jailbreaking/) before considering that route.
+
 ## Configuration
 
 Edit [dashboard.ini](dashboard.ini) (or pass `--config /path/to/local.ini`) and restart the server to apply changes. CLI `--bind` and `--port` flags take precedence over the file.
